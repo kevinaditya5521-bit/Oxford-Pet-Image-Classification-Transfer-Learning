@@ -1,0 +1,6 @@
+Kode,Strategi,Trainable Params,Total Params,LR,Epoch Konvergen,Epoch Dijalankan,Waktu (s),Train Acc,Val Acc,Gap,Test Macro F1
+B1,B1_scratch,11181642,11181642,[0.001],10,15,222.9,0.4993,0.4933,0.006,0.4591
+B2,B2_feature_extraction,5130,11181642,[0.001],22,27,382.9,0.9511,0.9027,0.0484,0.8885
+B3,B3_finetune_aug,8398858,11181642,"[0.0001, 0.001]",2,7,100.7,0.9158,0.896,0.0199,0.9029
+B4,B4_finetune_noaug,8398858,11181642,"[0.0001, 0.001]",2,7,67.2,0.9705,0.9195,0.051,0.9045
+B5,B5_efficientnet_b0,3168550,4020358,"[0.0001, 0.001]",6,11,156.6,0.9849,0.9396,0.0453,0.9363

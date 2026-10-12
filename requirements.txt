@@ -1,0 +1,8 @@
+# Diuji pada Google Colab (Python 3.13, PyTorch 2.11 + CUDA, GPU Tesla T4)
+torch>=2.0
+torchvision>=0.15
+numpy
+pandas
+scikit-learn
+matplotlib
+pillow

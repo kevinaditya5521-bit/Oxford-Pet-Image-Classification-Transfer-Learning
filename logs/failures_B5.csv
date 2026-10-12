@@ -1,0 +1,20 @@
+idx,file,ground_truth,prediksi,confidence
+277,Birman_79.jpg,Birman,Ragdoll,0.9995
+146,Bengal_134.jpg,Bengal,Abyssinian,0.9889
+104,american_pit_bull_terrier_197.jpg,American Pit Bull Terrier,Staffordshire Bull Terrier,0.9253
+196,Birman_185.jpg,Birman,Ragdoll,0.9135
+137,american_pit_bull_terrier_26.jpg,American Pit Bull Terrier,Staffordshire Bull Terrier,0.9078
+166,Birman_121.jpg,Birman,Ragdoll,0.877
+50,american_pit_bull_terrier_98.jpg,American Pit Bull Terrier,Staffordshire Bull Terrier,0.8185
+75,staffordshire_bull_terrier_62.jpg,Staffordshire Bull Terrier,American Pit Bull Terrier,0.7566
+251,Birman_109.jpg,Birman,Ragdoll,0.7541
+207,american_pit_bull_terrier_1.jpg,American Pit Bull Terrier,Staffordshire Bull Terrier,0.7432
+219,Birman_120.jpg,Birman,Ragdoll,0.6698
+38,Birman_114.jpg,Birman,Ragdoll,0.6145
+74,Ragdoll_245.jpg,Ragdoll,Birman,0.6044
+92,staffordshire_bull_terrier_76.jpg,Staffordshire Bull Terrier,American Pit Bull Terrier,0.6016
+144,american_pit_bull_terrier_89.jpg,American Pit Bull Terrier,Staffordshire Bull Terrier,0.5877
+173,beagle_4.jpg,Beagle,American Pit Bull Terrier,0.5701
+288,Birman_143.jpg,Birman,Ragdoll,0.5008
+1,beagle_70.jpg,Beagle,Staffordshire Bull Terrier,0.3905
+161,Abyssinian_215.jpg,Abyssinian,Bengal,0.3452
