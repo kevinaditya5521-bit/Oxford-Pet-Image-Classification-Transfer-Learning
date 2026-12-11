@@ -1,4 +1,4 @@
-# Tugas 05 – Transfer Learning untuk Klasifikasi Citra dengan Data Terbatas
+# Transfer Learning untuk Klasifikasi Citra dengan Data Terbatas
 
 **Mata Kuliah:** Deep Learning (Sesi 05 – Advanced CNNs and Transfer Learning)  
 **Nama:** Kevin Aditya Pratama  
